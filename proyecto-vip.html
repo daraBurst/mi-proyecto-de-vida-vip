@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyecto de Vida Personal | Ingeniería en Sistemas</title>
+    <style>
+      :root {
+        --primary: #102a43;
+        --secondary: #2f80ed;
+        --accent: #f2c94c;
+        --light: #f7f9fc;
+        --text: #243b53;
+        --card: #ffffff;
+        --border: #d9e2ec;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: var(--light);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      header {
+        background:
+          linear-gradient(rgba(16, 42, 67, 0.85), rgba(16, 42, 67, 0.85)),
+          url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80");
+        background-size: cover;
+        background-position: center;
+        color: white;
+        padding: 90px 20px;
+        text-align: center;
+      }
+
+      header h1 {
+        font-size: 42px;
+        margin-bottom: 15px;
+      }
+
+      header p {
+        max-width: 850px;
+        margin: auto;
+        font-size: 18px;
+      }
+
+      nav {
+        background: var(--primary);
+        padding: 14px;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin: 8px 12px;
+        display: inline-block;
+        font-weight: bold;
+        font-size: 14px;
+      }
+
+      nav a:hover {
+        color: var(--accent);
+      }
+
+      main {
+        max-width: 1100px;
+        margin: auto;
+        padding: 35px 20px;
+      }
+
+      section {
+        background: var(--card);
+        margin-bottom: 28px;
+        padding: 30px;
+        border-radius: 16px;
+        box-shadow: 0 8px 22px rgba(16, 42, 67, 0.08);
+        border: 1px solid var(--border);
+      }
+
+      h2 {
+        color: var(--primary);
+        margin-bottom: 16px;
+        border-left: 6px solid var(--secondary);
+        padding-left: 12px;
+      }
+
+      h3 {
+        margin-top: 20px;
+        margin-bottom: 10px;
+        color: var(--secondary);
+      }
+
+      p {
+        margin-bottom: 14px;
+      }
+
+      ul {
+        margin-left: 25px;
+        margin-top: 10px;
+      }
+
+      li {
+        margin-bottom: 8px;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 18px;
+        margin-top: 18px;
+      }
+
+      .card {
+        background: #f8fbff;
+        padding: 20px;
+        border-radius: 14px;
+        border: 1px solid var(--border);
+      }
+
+      .card img {
+        width: 100%;
+        height: 170px;
+        object-fit: cover;
+        border-radius: 12px;
+        margin-bottom: 12px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 18px;
+        overflow: hidden;
+        border-radius: 12px;
+      }
+
+      th,
+      td {
+        border: 1px solid var(--border);
+        padding: 13px;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      th {
+        background: var(--primary);
+        color: white;
+      }
+
+      tr:nth-child(even) {
+        background: #f8fbff;
+      }
+
+      .highlight {
+        background: #fff8df;
+        border-left: 5px solid var(--accent);
+        padding: 16px;
+        border-radius: 10px;
+        margin-top: 14px;
+      }
+
+      .quote {
+        font-style: italic;
+        font-size: 18px;
+        color: var(--primary);
+        text-align: center;
+        margin: 18px 0;
+        padding: 18px;
+        background: #edf4ff;
+        border-radius: 12px;
+      }
+
+      footer {
+        background: var(--primary);
+        color: white;
+        text-align: center;
+        padding: 25px;
+        margin-top: 30px;
+      }
+
+      @media (max-width: 700px) {
+        header h1 {
+          font-size: 30px;
+        }
+
+        section {
+          padding: 22px;
+        }
+
+        table {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Proyecto de Vida Personal</h1>
+      <p>
+        Facultad de Ingeniería en Sistemas | Universidad Mariano Gálvez de
+        Guatemala | Primer Semestre
+      </p>
+      <p>
+        Este proyecto representa mi propósito, mis metas y los valores que deseo
+        practicar para crecer como persona, estudiante y futuro profesional.
+      </p>
+    </header>
+
+    <nav>
+      <a href="#vision">Visión</a>
+      <a href="#mision">Misión</a>
+      <a href="#principios">Principios</a>
+      <a href="#valores">Valores</a>
+      <a href="#apoyo">Áreas de apoyo</a>
+      <a href="#metas">Metas</a>
+      <a href="#estrategias">Estrategias</a>
+      <a href="#cronograma">Cronograma</a>
+      <a href="#publicacion">Publicación</a>
+    </nav>
+
+    <main>
+      <section id="vision">
+        <h2>Visión</h2>
+        <p>
+          Mi visión es convertirme en un profesional de Ingeniería en Sistemas
+          responsable, íntegro y exitoso, capaz de usar la tecnología para
+          resolver problemas reales y aportar soluciones útiles a la sociedad.
+        </p>
+        <p>
+          Deseo ser una persona que combine el conocimiento técnico con valores
+          humanos, manteniendo siempre la fe, la disciplina y el deseo de
+          superación.
+        </p>
+        <div class="quote">
+          “Estoy firmemente en la vía del éxito, mejorando cada día en toda
+          forma.”
+        </div>
+      </section>
+
+      <section id="mision">
+        <h2>Misión</h2>
+        <p>
+          Mi misión es formarme académica, personal y espiritualmente para
+          alcanzar mis metas. Para lograrlo, debo estudiar con responsabilidad,
+          controlar mis emociones, practicar la integridad y mantener una
+          actitud positiva ante los retos.
+        </p>
+        <ul>
+          <li>Estudiar con disciplina y constancia.</li>
+          <li>Aplicar mis conocimientos en proyectos reales.</li>
+          <li>Actuar con honestidad y respeto.</li>
+          <li>Confiar en Dios y buscar su guía en mis decisiones.</li>
+          <li>Servir a mi familia, comunidad y país.</li>
+        </ul>
+      </section>
+
+      <section id="principios">
+        <h2>Principios</h2>
+        <p>
+          Los principios son la base que guía mis decisiones. Como estudiante y
+          futuro ingeniero, debo vivir de acuerdo con principios que fortalezcan
+          mi carácter y me ayuden a actuar correctamente.
+        </p>
+        <div class="grid">
+          <div class="card">
+            <img
+              src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=80"
+              alt="Estudio y responsabilidad"
+            />
+            <h3>Integridad</h3>
+            <p>Actuar correctamente aunque nadie me esté observando.</p>
+          </div>
+          <div class="card">
+            <img
+              src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=800&q=80"
+              alt="Organización personal"
+            />
+            <h3>Responsabilidad</h3>
+            <p>Cumplir con mis tareas, compromisos y obligaciones.</p>
+          </div>
+          <div class="card">
+            <img
+              src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80"
+              alt="Reflexión espiritual"
+            />
+            <h3>Fe</h3>
+            <p>
+              Confiar en Dios y pedir sabiduría para tomar buenas decisiones.
+            </p>
+          </div>
+        </div>
+        <ul>
+          <li>Dominio propio para controlar mi temperamento.</li>
+          <li>Amor y compasión para tratar bien a los demás.</li>
+          <li>Generosidad con sentido común.</li>
+          <li>Perseverancia para no abandonar mis metas.</li>
+          <li>
+            Pensamiento positivo para enfrentar los problemas con esperanza.
+          </li>
+        </ul>
+      </section>
+
+      <section id="valores">
+        <h2>Valores</h2>
+        <p>
+          Los valores representan la forma en que quiero comportarme en mi vida
+          diaria. Son importantes porque reflejan mi educación, mi carácter y mi
+          compromiso con los demás.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Valor</th>
+              <th>Cómo lo aplico</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Respeto</td>
+              <td>Escuchando a los demás y valorando sus ideas.</td>
+            </tr>
+            <tr>
+              <td>Honestidad</td>
+              <td>
+                Actuando con verdad en mis estudios, trabajo y relaciones.
+              </td>
+            </tr>
+            <tr>
+              <td>Compromiso</td>
+              <td>Cumpliendo lo que prometo y esforzándome por mejorar.</td>
+            </tr>
+            <tr>
+              <td>Humildad</td>
+              <td>Reconociendo mis errores y aprendiendo de otras personas.</td>
+            </tr>
+            <tr>
+              <td>Solidaridad</td>
+              <td>Ayudando a quienes lo necesitan cuando esté a mi alcance.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="apoyo">
+        <h2>Áreas de apoyo para desarrollar mi proyecto</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Aspecto ciudadano</h3>
+            <p>
+              Ser un ciudadano responsable implica respetar las normas, cuidar
+              el entorno y contribuir positivamente a la comunidad.
+            </p>
+            <ul>
+              <li>Respetar leyes y normas.</li>
+              <li>Cuidar los espacios públicos.</li>
+              <li>Actuar con responsabilidad social.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Aspecto emocional</h3>
+            <p>
+              Debo aprender a controlar mi temperamento, actuar con paciencia y
+              mantener una actitud positiva ante las dificultades.
+            </p>
+            <ul>
+              <li>Controlar emociones negativas.</li>
+              <li>Practicar el autocontrol.</li>
+              <li>Aprender de los errores.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Aspecto espiritual</h3>
+            <p>
+              La fe fortalece mi vida y me ayuda a tomar decisiones con
+              sabiduría, amor y compasión.
+            </p>
+            <ul>
+              <li>Orar y confiar en Dios.</li>
+              <li>Practicar amor y compasión.</li>
+              <li>Vivir con propósito.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="objetivo">
+        <h2>Objetivo de mi visión</h2>
+        <p>
+          Prepararme como estudiante de Ingeniería en Sistemas para llegar a ser
+          un profesional competente, ético y servicial. Mi objetivo es alcanzar
+          estabilidad personal y profesional, apoyar a mi familia y utilizar la
+          tecnología como una herramienta para generar soluciones.
+        </p>
+        <div class="highlight">
+          Para lograr mi visión debo unir tres elementos importantes:
+          conocimiento, valores y fe.
+        </div>
+      </section>
+
+      <section id="metas">
+        <h2>Metas a corto, mediano y largo plazo</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Tiempo</th>
+              <th>Metas</th>
+              <th>Resultado esperado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Corto plazo</td>
+              <td>
+                Aprobar el primer semestre, entregar tareas a tiempo y organizar
+                mejor mis horarios.
+              </td>
+              <td>Mejor rendimiento académico y mayor disciplina.</td>
+            </tr>
+            <tr>
+              <td>Mediano plazo</td>
+              <td>
+                Avanzar en la carrera, aprender programación, mejorar mi
+                carácter y buscar experiencia práctica.
+              </td>
+              <td>Mayor preparación técnica y personal.</td>
+            </tr>
+            <tr>
+              <td>Largo plazo</td>
+              <td>
+                Graduarme como ingeniero en sistemas, conseguir un buen empleo o
+                emprender.
+              </td>
+              <td>
+                Estabilidad profesional, apoyo a mi familia y servicio a la
+                sociedad.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="aspectos">
+        <h2>Aspectos a considerar</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Puntos fuertes</h3>
+            <ul>
+              <li>Deseo de superación.</li>
+              <li>Fe en Dios.</li>
+              <li>Interés por la tecnología.</li>
+              <li>Capacidad de aprender.</li>
+              <li>Pensamiento positivo.</li>
+              <li>Responsabilidad.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Puntos débiles</h3>
+            <ul>
+              <li>Distracciones.</li>
+              <li>Falta de organización.</li>
+              <li>Cansancio.</li>
+              <li>Poca paciencia.</li>
+              <li>Dificultad para mantener la disciplina.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="principios-metas">
+        <h2>Principios para alcanzar mis metas</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Tiempo</th>
+              <th>Principios necesarios</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Corto plazo</td>
+              <td>Disciplina, puntualidad, responsabilidad y organización.</td>
+            </tr>
+            <tr>
+              <td>Mediano plazo</td>
+              <td>
+                Perseverancia, dominio propio, aprendizaje continuo e
+                integridad.
+              </td>
+            </tr>
+            <tr>
+              <td>Largo plazo</td>
+              <td>
+                Fe en Dios, esfuerzo constante, servicio, generosidad y
+                compromiso profesional.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="estrategias">
+        <h2>Matriz de estrategias</h2>
+        <p>
+          Esta matriz muestra las acciones que debo tomar para alcanzar mis
+          metas y superar las dificultades que puedan presentarse en el camino.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Estrategia</th>
+              <th>Corto plazo</th>
+              <th>Mediano plazo</th>
+              <th>Largo plazo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Para alcanzar mis metas</td>
+              <td>Crear horarios de estudio y cumplir con mis tareas.</td>
+              <td>
+                Aprender nuevas herramientas tecnológicas y practicar
+                programación.
+              </td>
+              <td>
+                Graduarme y aplicar mis conocimientos en el área profesional.
+              </td>
+            </tr>
+            <tr>
+              <td>Para vencer los obstáculos</td>
+              <td>Evitar distracciones y pedir ayuda cuando sea necesario.</td>
+              <td>Mantener la motivación aunque existan dificultades.</td>
+              <td>Ser perseverante y no abandonar mis sueños.</td>
+            </tr>
+            <tr>
+              <td>Para vencer los problemas</td>
+              <td>Pensar antes de actuar y controlar mis emociones.</td>
+              <td>Buscar soluciones con paciencia y sentido común.</td>
+              <td>
+                Confiar en Dios, actuar con integridad y tomar buenas
+                decisiones.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="cronograma">
+        <h2>Cronograma de actividades</h2>
+        <p>
+          El siguiente cronograma presenta ocho actividades importantes para mi
+          proyecto de vida. Cada actividad tiene una fecha estimada de
+          finalización, colocada únicamente en el plazo que corresponde: corto,
+          mediano o largo plazo.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Actividades</th>
+              <th>Corto plazo</th>
+              <th>Mediano plazo</th>
+              <th>Largo plazo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Organizar mi horario de estudio y tareas universitarias.</td>
+              <td>Junio 2026</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>
+                Entregar puntualmente las tareas y proyectos del primer
+                semestre.
+              </td>
+              <td>Julio 2026</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>
+                Aprobar satisfactoriamente los cursos del primer semestre.
+              </td>
+              <td>Noviembre 2026</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>
+                Mejorar mis hábitos de disciplina, puntualidad y
+                responsabilidad.
+              </td>
+              <td>Diciembre 2026</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Aprender bases sólidas de programación y desarrollo web.</td>
+              <td></td>
+              <td>Diciembre 2027</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>
+                Participar en proyectos académicos relacionados con tecnología.
+              </td>
+              <td></td>
+              <td>Noviembre 2028</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>
+                Buscar experiencia laboral, práctica profesional o proyectos
+                reales.
+              </td>
+              <td></td>
+              <td>Diciembre 2029</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>
+                Graduarme como Ingeniero en Sistemas y desarrollarme
+                profesionalmente.
+              </td>
+              <td></td>
+              <td></td>
+              <td>Noviembre 2031</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Proyecto de Vida Personal | Ingeniería en Sistemas | Universidad Mariano
+        Gálvez de Guatemala
+      </p>
+      <p>
+        Elaborado como parte del crecimiento académico, personal y espiritual.
+      </p>
+    </footer>
+  </body>
+</html>
