@@ -100,6 +100,21 @@
         color: var(--secondary);
       }
 
+      #studentName {
+        margin-top: 20px;
+        margin-bottom: 10px;
+        color: var(--text);
+        background-color: white;
+        padding: 12px 20px;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        display: inline-block;
+        max-width: 100%;
+        box-sizing: border-box;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+      }
+
       p {
         margin-bottom: 14px;
       }
@@ -199,15 +214,31 @@
         table {
           font-size: 14px;
         }
+        #studentName {
+          display: block;
+          width: 100%;
+          padding: 10px 16px;
+          font-size: 1.2rem;
+          text-align: center;
+        }
+      }
+
+      /* Small phones */
+      @media (max-width: 480px) {
+        #studentName {
+          padding: 8px 12px;
+          font-size: 1rem;
+        }
       }
     </style>
   </head>
   <body>
     <header>
       <h1>Proyecto de Vida Personal</h1>
+      <h3 id="studentName">Estuardo Rafael Lopez Meza</h3>
       <p>
         Facultad de Ingeniería en Sistemas | Universidad Mariano Gálvez de
-        Guatemala | Primer Semestre
+        Guatemala
       </p>
       <p>
         Este proyecto representa mi propósito, mis metas y los valores que deseo
@@ -240,8 +271,7 @@
           superación.
         </p>
         <div class="quote">
-          “Estoy firmemente en la vía del éxito, mejorando cada día en toda
-          forma.”
+          “El establo vacio se mantiene limpio, pero no produce ganancia. - Prov 14:4”
         </div>
       </section>
 
@@ -644,9 +674,7 @@
         Proyecto de Vida Personal | Ingeniería en Sistemas | Universidad Mariano
         Gálvez de Guatemala
       </p>
-      <p>
-        Elaborado como parte del crecimiento académico, personal y espiritual.
-      </p>
+      <p>Elaborado como parte del curso Desarrollo Humano.</p>
     </footer>
   </body>
 </html>
